@@ -53,6 +53,55 @@
   font-style: normal;
   font-display: swap;
 }
+@font-face {
+  font-family: "Michroma";
+  src: url("fonts/whichwatch/michroma_regular.ttf") format("truetype");
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "M PLUS 1";
+  src: url("fonts/whichwatch/mplus1_regular.ttf") format("truetype");
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "M PLUS 1";
+  src: url("fonts/whichwatch/mplus1_medium.ttf") format("truetype");
+  font-weight: 500;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "M PLUS 1";
+  src: url("fonts/whichwatch/mplus1_semibold.ttf") format("truetype");
+  font-weight: 600;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "M PLUS 1";
+  src: url("fonts/whichwatch/mplus1_bold.ttf") format("truetype");
+  font-weight: 700;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "M PLUS 1";
+  src: url("fonts/whichwatch/mplus1_extrabold.ttf") format("truetype");
+  font-weight: 800;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Departure Mono";
+  src: url("fonts/whichwatch/departure-mono.woff2") format("woff2");
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
 
 :root {
   --paper: #f2f0e9;
@@ -375,6 +424,134 @@ h1, h2, h3, p { margin: 0; }
   color: #5a4430;
 }
 
+/* ---- WhichWatch tile (spans the full row below the two app tiles) ---- */
+.tile-watch {
+  grid-column: 1 / -1;
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(280px, 360px);
+  gap: 26px 40px;
+  align-items: center;
+  min-height: 0;
+  padding: 30px 32px 26px;
+  color: #114B5F;
+  font-family: "M PLUS 1", var(--jost);
+  background: #CAF7E2;
+  border: 1px solid #114B5F;
+  border-radius: 12px;
+  overflow: hidden;
+}
+.tile-watch:hover {
+  border-color: #114B5F;
+  box-shadow: 0 12px 24px rgba(17, 75, 95, .16);
+}
+.tile-watch:focus-visible { outline: 2px solid #7F557D; outline-offset: 4px; }
+.tile-watch .ww-copy { display: flex; flex-direction: column; min-width: 0; }
+.tile-watch .ww-meta {
+  font-family: "Departure Mono", monospace;
+  font-size: 11px;
+  letter-spacing: .08em;
+  text-transform: uppercase;
+  color: #7F557D;
+}
+.tile-watch h3 {
+  font-family: "Michroma", "M PLUS 1", sans-serif;
+  font-weight: 400;
+  font-size: clamp(28px, 3.4vw, 42px);
+  line-height: 1.05;
+  letter-spacing: .005em;
+  margin-top: 12px;
+  color: #114B5F;
+}
+.tile-watch h3 span { color: #7F557D; }
+.tile-watch .ww-sub {
+  font-family: "M PLUS 1", sans-serif;
+  font-weight: 600;
+  font-size: 17px;
+  line-height: 1.35;
+  color: #2F5F6C;
+  margin-top: 6px;
+}
+.tile-watch .ww-text {
+  margin-top: 10px;
+  font-size: 15px;
+  line-height: 1.55;
+  color: #114B5F;
+  max-width: 58ch;
+}
+.tile-watch .ww-list {
+  list-style: none;
+  margin: 14px 0 0;
+  padding: 12px 0 0;
+  border-top: 1px solid rgba(17, 75, 95, .25);
+  display: grid;
+  gap: 4px;
+  font-size: 13.5px;
+  line-height: 1.45;
+  color: #114B5F;
+}
+.tile-watch .ww-list li::before { content: "·"; color: #7F557D; font-weight: 700; margin-right: 8px; }
+.tile-watch .ww-link {
+  margin-top: 18px;
+  align-self: flex-start;
+  font-weight: 700;
+  font-size: 15px;
+  color: #114B5F;
+  text-decoration: underline;
+  text-decoration-thickness: 1.5px;
+  text-underline-offset: 4px;
+}
+.tile-watch:hover .ww-link { color: #7F557D; }
+.tile-watch .ww-foot {
+  margin-top: 10px;
+  font-family: "Departure Mono", monospace;
+  font-size: 10.5px;
+  letter-spacing: .06em;
+  text-transform: uppercase;
+  color: #2F5F6C;
+}
+.tile-watch .ww-art {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 10px;
+  width: 100%;
+  align-self: center;
+}
+.ww-mini {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  padding: 9px 10px 8px;
+  background: #F7FFFB;
+  border: 1.5px solid #114B5F;
+  border-radius: 12px;
+  min-width: 0;
+}
+.ww-mini.sel { background: #FCBF49; border-width: 2px; }
+.ww-mini-row { display: flex; align-items: center; gap: 8px; min-width: 0; }
+.ww-mini-row svg { width: 38px; height: 38px; flex: none; display: block; }
+.ww-mini-name {
+  font-family: "M PLUS 1", sans-serif;
+  font-weight: 700;
+  font-size: 12.5px;
+  line-height: 1.2;
+  color: #114B5F;
+}
+.ww-mini-lcd {
+  display: flex;
+  justify-content: space-between;
+  gap: 4px;
+  padding: 4px 5px 3px;
+  border-radius: 4px;
+  background: #DDF2EA;
+  font-family: "Departure Mono", monospace;
+  font-size: 9px;
+  line-height: 1.2;
+  letter-spacing: 0;
+  color: #114B5F;
+  white-space: nowrap;
+}
+.ww-mini.sel .ww-mini-lcd { background: #114B5F; color: #FCBF49; }
+
 /* --------------------------------------------------------------------------
    About note
    -------------------------------------------------------------------------- */
@@ -422,6 +599,8 @@ h1, h2, h3, p { margin: 0; }
   .tile-wow .tile-art img { width: 150px; height: 150px; }
   .tile-wow .tile-link { padding-top: 20px; }
   .tile-whiskey .tile-link { padding-top: 20px; }
+  .tile-watch { grid-template-columns: 1fr; padding: 26px 24px 22px; }
+  .tile-watch .ww-art { max-width: 360px; }
 }
 @media (max-width: 600px) {
   :root { --pad: 18px; }
@@ -434,6 +613,10 @@ h1, h2, h3, p { margin: 0; }
   .tile-wow { padding: 20px 16px 20px; }
   .tile-whiskey { padding: 22px 12px; }
   .tile-label { padding: 20px 16px 18px; }
+  .tile-watch { padding: 22px 16px 20px; gap: 20px; }
+  .tile-watch .ww-art { max-width: 100%; gap: 8px; }
+  .ww-mini { padding: 8px 8px 7px; }
+  .ww-mini-row svg { width: 34px; height: 34px; }
   .foot-inner { flex-direction: column; }
 }
 @media (prefers-reduced-motion: reduce) {

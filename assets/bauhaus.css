@@ -151,10 +151,10 @@ h1, h2, h3, p { margin: 0; }
   margin-bottom: 18px;
 }
 .intro h1 {
-  font-size: clamp(54px, 7.6vw, 102px);
+  font-size: clamp(46px, 6.4vw, 88px);
   font-weight: 500;
-  line-height: .96;
-  letter-spacing: -.032em;
+  line-height: .98;
+  letter-spacing: -.035em;
 }
 .intro-side { padding-bottom: 8px; }
 .intro-side p {
@@ -440,7 +440,7 @@ h1, h2, h3, p { margin: 0; }
   .wordmark { font-size: 16px; }
   .head-nav { gap: 16px; }
   .head-nav a { font-size: 13.5px; }
-  .intro h1 { font-size: clamp(46px, 14vw, 68px); }
+  .intro h1 { font-size: clamp(40px, 12.5vw, 60px); }
   .intro-side p { font-size: 16.5px; }
   .tile-wow { padding: 20px 16px 20px; }
   .tile-whiskey { padding: 22px 12px; }

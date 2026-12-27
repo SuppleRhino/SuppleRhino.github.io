@@ -1,15 +1,25 @@
-# DC's WoW Forever Companion
+# SuppleRhino Apps
 
-Landing page for the WoW: Forever companion apps and host service.
+Directory site for the apps and projects by SuppleRhino, served with GitHub Pages at https://supplerhino.github.io/
 
-The page is served with GitHub Pages at https://supplerhino.github.io/
+## Pages
 
-It links to these repos:
+- `index.html` — app directory, grouped by project:
+  - **WoW Companion** — SuppleCompanion, HostSuppleCompanion and Remote Supple Companion (Windows and Android)
+  - **Whiskey Tracker** — UpperCask for Android
+  It lists every app with current download links, release notes links and repositories.
+- `wow-companion.html` — full WoW Companion page with downloads, setup guide, troubleshooting and repositories.
 
-- [SuppleCompanion](https://github.com/SuppleRhino/SuppleCompanion) - portable Windows app with local app-data storage
-- [HostSuppleCompanion](https://github.com/SuppleRhino/HostSuppleCompanion) - Windows host service, installer and checker script
-- [RemoteSuppleCompanion](https://github.com/SuppleRhino/RemoteSuppleCompanion) - Windows and Android client with shared host sync
+## Download links and versions
 
-Download buttons use the `releases/latest/download` paths for fixed asset names. A small script on the page asks the GitHub API for the latest release of each repo and updates version badges and the host installer link. Static links remain in place if the API is rate limited or unavailable.
+Download buttons use the `releases/latest/download` paths for fixed asset names, or explicit fallback version URLs. A small script on each page asks the GitHub API for the latest release of each repo and updates version badges and download links. Static links remain in place if the API is rate limited or unavailable.
 
-Update the static fallback versions and host installer link in `index.html` when a repo changes release names or adds a major feature.
+- `data-repo-version="RepoName"` — version badge
+- `data-latest-asset="RepoName"` with `data-asset-name`, or `data-asset-prefix` + `data-asset-suffix` — download link updated from the latest release
+
+Update the static fallback versions and download links when a repo changes release asset names or adds a major feature. New apps can be added under their project section on `index.html` with a matching release lookup in the page script.
+
+## Assets
+
+- `assets/brand/` — project icons and logos (`companion-icon.png`, `supple-forever-logo.png`, `uppercask-seal.svg`, `uppercask-icon.png`, `site-mark.svg`, `site-icon.png`)
+- `assets/` — shared styles (`ui.css`, `site.css`, `directory.css`), self-hosted fonts and interface art

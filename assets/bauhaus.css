@@ -62,7 +62,6 @@
   --hair: rgba(20, 20, 20, .2);
   --red: #cf3a2e;
   --blue: #1e4d98;
-  --yellow: #e7bd3c;
   --jost: "Jost", "Futura", "Century Gothic", sans-serif;
   --max: 1180px;
   --pad: 36px;
@@ -163,16 +162,6 @@ h1, h2, h3, p { margin: 0; }
   color: var(--ink-soft);
   max-width: 34ch;
 }
-.swatches {
-  display: flex;
-  gap: 5px;
-  margin-top: 26px;
-}
-.swatches span { width: 17px; height: 17px; display: block; }
-.swatches span:nth-child(1) { background: var(--red); }
-.swatches span:nth-child(2) { background: var(--yellow); }
-.swatches span:nth-child(3) { background: var(--blue); }
-
 /* --------------------------------------------------------------------------
    Projects
    -------------------------------------------------------------------------- */

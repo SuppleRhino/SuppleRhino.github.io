@@ -3,286 +3,100 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>SuppleRhino Apps — WoW Companion &amp; Whiskey Tracker</title>
-<meta name="description" content="Directory of apps by SuppleRhino: WoW Companion tools for World of Warcraft: Forever and UpperCask, a local-only Android whiskey journal.">
+<title>SuppleRhino — Apps</title>
+<meta name="description" content="SuppleRhino makes small, local-first apps: WoW Companion tools for World of Warcraft: Forever and UpperCask, a private Android whiskey journal.">
 <link rel="icon" type="image/png" href="assets/brand/site-icon.png">
 <link rel="stylesheet" href="assets/fonts.css">
-<link rel="stylesheet" href="assets/ui.css">
-<link rel="stylesheet" href="assets/site.css">
-<link rel="stylesheet" href="assets/directory.css">
+<link rel="stylesheet" href="assets/bauhaus.css">
 </head>
 <body>
-<header class="topnav">
-  <div class="topnav-inner">
-    <a class="topnav-brand" href="#top">SuppleRhino</a>
-    <a class="topnav-link" href="#wow">WoW Companion</a>
-    <a class="topnav-link" href="#whiskey">Whiskey Tracker</a>
-    <a class="topnav-link" href="#repos">Repositories</a>
+
+<header class="site-head">
+  <div class="head-inner">
+    <a class="wordmark" href="#top" aria-label="SuppleRhino home">
+      <span class="wordmark-mark" aria-hidden="true">SR</span>
+      SuppleRhino
+    </a>
+    <nav class="head-nav" aria-label="Primary">
+      <a href="#projects">Projects</a>
+      <a href="https://github.com/SuppleRhino">GitHub</a>
+    </nav>
   </div>
 </header>
 
-<main id="top" class="wrap site-main">
-  <section class="hero dir-hero" aria-labelledby="hub-title">
-    <div class="wc-keep hero-frame">
-      <span class="wc-plaque">Independent apps · Local-first</span>
-      <div class="hero-body">
-        <div class="dir-logos" aria-hidden="true">
-          <img class="dir-logo" src="assets/brand/companion-icon.png" alt="">
-          <img class="dir-logo" src="assets/brand/uppercask-icon.png" alt="">
-        </div>
-        <div class="hero-copy">
-          <p class="eyebrow">Apps &amp; projects by SuppleRhino</p>
-          <h1 id="hub-title">Pick a project. Find its apps.</h1>
-          <p class="lede">
-            A small directory of the apps built here, grouped by project. Every download,
-            release note and setup guide lives in one place.
-          </p>
-          <div class="wc-divider"></div>
-          <div class="hero-actions">
-            <a class="wc-button" href="#wow"><span>WoW Companion · 4 apps</span> <span class="arrow" aria-hidden="true">↓</span></a>
-            <a class="wc-key" href="#whiskey">Whiskey Tracker · UpperCask</a>
-          </div>
-        </div>
-      </div>
+<main id="top" class="page">
+  <section class="intro" aria-labelledby="intro-title">
+    <div>
+      <p class="kicker">Independent software by SuppleRhino</p>
+      <h1 id="intro-title">Small apps,<br>made properly.</h1>
+    </div>
+    <div class="intro-side">
+      <p>
+        Local-first tools for the things I enjoy using. Each project has its own
+        page with the apps, downloads and setup details.
+      </p>
+      <div class="swatches" aria-hidden="true"><span></span><span></span><span></span></div>
     </div>
   </section>
 
-  <!-- ===================================================================== -->
-  <!-- Project 01: WoW Companion                                             -->
-  <!-- ===================================================================== -->
-  <section id="wow" class="project-block" aria-labelledby="wow-title">
-    <div class="project-head">
-      <img class="project-icon" src="assets/brand/companion-icon.png" alt="">
-      <div class="project-head-copy">
-        <p class="project-kicker">Project 01 · World of Warcraft: Forever</p>
-        <h2 id="wow-title">WoW Companion</h2>
-        <p class="project-summary">
-          Character planning, reference and profession tools for World of Warcraft: Forever.
-          Use the portable Windows app on its own, or share one character list across the
-          house with the host and remote clients.
+  <section id="projects" class="projects" aria-labelledby="projects-title">
+    <div class="projects-head">
+      <h2 id="projects-title">Projects</h2>
+      <p>Two projects, five apps.</p>
+    </div>
+
+    <div class="tiles">
+      <a class="tile tile-wow" href="wow-companion.html">
+        <span class="tile-meta"><span>WoW Companion</span><span>4 apps</span></span>
+        <span class="tile-art" aria-hidden="true">
+          <img src="assets/brand/companion-icon.png" alt="">
+        </span>
+        <h3>SuppleRhino's WoW Forever Companion</h3>
+        <p class="tile-text">
+          Character planner, race and class reference, talents, professions and shared
+          character lists for World of Warcraft: Forever. Runs on Windows, with an
+          optional host and remote clients for the house.
         </p>
-      </div>
-      <div class="project-head-actions">
-        <a class="wc-button small" href="wow-companion.html"><span>Setup guide &amp; details</span> <span class="arrow" aria-hidden="true">→</span></a>
-      </div>
-    </div>
+        <span class="tile-link">Open WoW Companion →</span>
+        <span class="tile-foot">Windows &amp; Android · downloads, setup and troubleshooting</span>
+      </a>
 
-    <div class="download-grid">
-      <article class="download-card wc-panel">
-        <div class="card-top">
-          <h3>Supple Companion</h3>
-          <span class="badge" data-repo-version="SuppleCompanion">v0.3.3</span>
-        </div>
-        <p class="card-sub">Windows desktop · local data</p>
-        <p class="card-text">The portable Windows app. Characters live in an app-data folder next to the executable. No host or network setup needed.</p>
-        <ul class="facts">
-          <li>Windows 10 or 11</li>
-          <li>Races, planner, talents, professions and notes</li>
-          <li>Stores data in <code>app-data\companion-data.json</code></li>
-        </ul>
-        <div class="card-actions">
-          <a class="wc-button" data-latest-asset="SuppleCompanion" data-asset-name="Supple.Companion.exe"
-             href="https://github.com/SuppleRhino/SuppleCompanion/releases/latest/download/Supple.Companion.exe">
-            <span>Download Supple Companion.exe</span>
-          </a>
-          <a class="text-link" href="https://github.com/SuppleRhino/SuppleCompanion/releases/latest">Release notes</a>
-        </div>
-      </article>
-
-      <article class="download-card wc-panel">
-        <div class="card-top">
-          <h3>HostSuppleCompanion</h3>
-          <span class="badge" data-repo-version="HostSuppleCompanion">v0.2.2</span>
-        </div>
-        <p class="card-sub">Windows host · always-on PC</p>
-        <p class="card-text">The service that keeps the shared character file on your local network. Run it on one Windows PC that stays on.</p>
-        <ul class="facts">
-          <li>Runs as a Windows service</li>
-          <li>Creates the token and <code>connection.txt</code></li>
-          <li>Opens TCP port 47832 on private networks</li>
-        </ul>
-        <div class="card-actions">
-          <a class="wc-button" data-latest-asset="HostSuppleCompanion"
-             data-asset-prefix="HostSuppleCompanion-Setup-" data-asset-suffix=".exe"
-             href="https://github.com/SuppleRhino/HostSuppleCompanion/releases/v0.2.2/download/HostSuppleCompanion-Setup-0.2.2.exe">
-            <span>Download host installer</span>
-          </a>
-          <a class="text-link" href="https://github.com/SuppleRhino/HostSuppleCompanion/releases/latest">Release notes</a>
-        </div>
-      </article>
-
-      <article class="download-card wc-panel">
-        <div class="card-top">
-          <h3>Remote Supple Companion</h3>
-          <span class="badge" data-repo-version="RemoteSuppleCompanion">v0.3.1</span>
-        </div>
-        <p class="card-sub">Windows client · shared data</p>
-        <p class="card-text">The Windows app that connects to HostSuppleCompanion. Keeps a local cache so edits still save when the host is offline.</p>
-        <ul class="facts">
-          <li>Host Connection panel</li>
-          <li>Upload App-Data from an existing app-data folder</li>
-          <li>Syncs by revision with timestamp merges</li>
-        </ul>
-        <div class="card-actions">
-          <a class="wc-button" data-latest-asset="RemoteSuppleCompanion" data-asset-name="Remote.Supple.Companion.exe"
-             href="https://github.com/SuppleRhino/RemoteSuppleCompanion/releases/latest/download/Remote.Supple.Companion.exe">
-            <span>Download Remote exe</span>
-          </a>
-          <a class="text-link" href="https://github.com/SuppleRhino/RemoteSuppleCompanion/releases/latest">Release notes</a>
-        </div>
-      </article>
-
-      <article class="download-card wc-panel">
-        <div class="card-top">
-          <h3>Remote Supple Companion</h3>
-          <span class="badge" data-repo-version="RemoteSuppleCompanion">v0.3.1</span>
-        </div>
-        <p class="card-sub">Android · shared data</p>
-        <p class="card-text">The Android client for the same host. Android 17 asks for nearby devices permission on first launch so it can reach your local network.</p>
-        <ul class="facts">
-          <li>Android 7 and newer</li>
-          <li>Package <code>gg.wowforever.companion.remote</code></li>
-          <li>Sideload the signed APK</li>
-        </ul>
-        <div class="card-actions">
-          <a class="wc-button" data-latest-asset="RemoteSuppleCompanion" data-asset-name="Remote.Supple.Companion.apk"
-             href="https://github.com/SuppleRhino/RemoteSuppleCompanion/releases/latest/download/Remote.Supple.Companion.apk">
-            <span>Download Android APK</span>
-          </a>
-          <a class="text-link" href="https://github.com/SuppleRhino/RemoteSuppleCompanion/releases/latest">Release notes</a>
-        </div>
-      </article>
-    </div>
-  </section>
-
-  <!-- ===================================================================== -->
-  <!-- Project 02: Whiskey Tracker                                           -->
-  <!-- ===================================================================== -->
-  <section id="whiskey" class="project-block project-whiskey" aria-labelledby="whiskey-title">
-    <div class="project-head">
-      <img class="project-icon" src="assets/brand/uppercask-icon.png" alt="">
-      <div class="project-head-copy">
-        <p class="project-kicker">Project 02 · Whiskey tracker</p>
-        <h2 id="whiskey-title">Whiskey Tracker</h2>
-        <p class="project-summary">
-          UpperCask is a private whiskey journal and tasting notebook for Android. Log bottles
-          and bar pours, keep label photos, match the colour in the glass, record tasting notes
-          and ratings, and see your patterns in Insights — all stored on your phone.
-        </p>
-      </div>
-      <div class="project-head-actions">
-        <a class="wc-button small" href="https://github.com/SuppleRhino/UpperCask"><span>Open UpperCask on GitHub</span> <span class="arrow" aria-hidden="true">→</span></a>
-      </div>
-    </div>
-
-    <div class="download-grid is-single">
-      <article class="download-card wc-panel">
-        <div class="card-top">
+      <a class="tile tile-whiskey" href="uppercask.html">
+        <span class="tile-label">
+          <span class="tile-meta"><span>Whiskey Tracker · Android</span><img class="tile-seal" src="assets/brand/uppercask-icon.png" alt="" aria-hidden="true"></span>
           <h3>UpperCask</h3>
-          <span class="badge" data-repo-version="UpperCask">v0.2.0</span>
-        </div>
-        <p class="card-sub">Android · local-only whiskey journal</p>
-        <p class="card-text">A complete tasting ledger for Scotch, Irish, bourbon and everything else. Only brand, name, type and rating are required; everything else can be left blank as “Not recorded”.</p>
-        <ul class="facts">
-          <li>Android 8.0 or newer · package <code>com.supplerhino.uppercask</code></li>
-          <li>Label photos, colour match, legs, nose and flavour tags, rating out of 10, notes and favourites</li>
-          <li>Shelf search and filters, Insights, and one-file backup export/import</li>
-          <li>No account, no ads, no cloud and no <code>INTERNET</code> permission</li>
-        </ul>
-        <div class="card-actions">
-          <a class="wc-button" data-latest-asset="UpperCask" data-asset-prefix="UpperCask-v" data-asset-suffix=".apk"
-             href="https://github.com/SuppleRhino/UpperCask/releases/v0.2.0/download/UpperCask-v0.2.0.apk">
-            <span>Download UpperCask APK</span>
-          </a>
-          <a class="text-link" href="https://github.com/SuppleRhino/UpperCask/releases/latest">Release notes</a>
-          <a class="text-link" href="https://github.com/SuppleRhino/UpperCask#readme">How to use it</a>
-        </div>
-      </article>
-    </div>
-    <p class="project-note wc-well">
-      <strong>Private by design:</strong> logs and label photos stay on the device. Use
-      <strong>Settings → Export backup</strong> to save a single JSON file, then
-      <strong>Import backup</strong> on a new phone.
-    </p>
-  </section>
-
-  <!-- ===================================================================== -->
-  <!-- Repositories                                                          -->
-  <!-- ===================================================================== -->
-  <section id="repos" class="site-section" aria-labelledby="repos-h">
-    <div class="sec-head">
-      <h2 class="h-gold" id="repos-h">Repositories</h2>
-      <p>Source code, issues and release history for every app.</p>
-    </div>
-    <div class="repo-grid cols-4">
-      <a class="repo-card wc-panel" href="https://github.com/SuppleRhino/SuppleCompanion">
-        <p class="card-sub">WoW Companion</p>
-        <h3>SuppleCompanion</h3>
-        <p>Portable Windows app with local app-data storage.</p>
-        <span class="repo-link">Open repo →</span>
-      </a>
-      <a class="repo-card wc-panel" href="https://github.com/SuppleRhino/HostSuppleCompanion">
-        <p class="card-sub">WoW Companion</p>
-        <h3>HostSuppleCompanion</h3>
-        <p>Windows host service, installer and Host_Checker.ps1.</p>
-        <span class="repo-link">Open repo →</span>
-      </a>
-      <a class="repo-card wc-panel" href="https://github.com/SuppleRhino/RemoteSuppleCompanion">
-        <p class="card-sub">WoW Companion</p>
-        <h3>RemoteSuppleCompanion</h3>
-        <p>Windows and Android client with host sync and offline cache.</p>
-        <span class="repo-link">Open repo →</span>
-      </a>
-      <a class="repo-card wc-panel repo-card--whiskey" href="https://github.com/SuppleRhino/UpperCask">
-        <p class="card-sub">Whiskey Tracker</p>
-        <h3>UpperCask</h3>
-        <p>Local-only Android whiskey journal with photos, tastings and backups.</p>
-        <span class="repo-link">Open repo →</span>
+          <p class="tile-sub">A private whiskey ledger</p>
+          <p class="tile-text">
+            Log bottles and bar pours with label photos, match the colour in the glass,
+            keep tasting notes and ratings, and back everything up in one private file.
+          </p>
+          <ul class="tile-list">
+            <li>Search, favourites and style filters</li>
+            <li>Colour match beside your glass</li>
+            <li>Nose, flavour tags and rating out of 10</li>
+            <li>Insights and one-file backups</li>
+          </ul>
+          <span class="tile-link">Open UpperCask →</span>
+          <span class="tile-foot">Android 8.0+ · local only · no account</span>
+        </span>
       </a>
     </div>
   </section>
 </main>
 
-<footer class="site-footer">
-  <div class="wrap">
-    <p>Independent personal projects by SuppleRhino. World of Warcraft and WoW: Forever names, icons and artwork belong to Blizzard Entertainment; WoW Companion is an unofficial fan project. UpperCask is a personal whiskey journal; whiskey names and labels belong to their respective owners.</p>
-    <p class="footer-links"><a href="wow-companion.html">WoW Companion setup guide</a><a href="#top">Back to top</a></p>
+<footer class="site-foot">
+  <div class="foot-inner">
+    <p>
+      Independent personal projects by SuppleRhino. World of Warcraft and WoW: Forever names,
+      icons and artwork belong to Blizzard Entertainment; WoW Companion is an unofficial fan project.
+      UpperCask is a personal whiskey journal; whiskey names and labels belong to their respective owners.
+    </p>
+    <div class="foot-links">
+      <a href="https://github.com/SuppleRhino">GitHub</a>
+      <a href="#top">Back to top</a>
+    </div>
   </div>
 </footer>
 
-<script>
-(function(){
-  const repos = ["SuppleCompanion", "HostSuppleCompanion", "RemoteSuppleCompanion", "UpperCask"];
-  repos.forEach(async function(name){
-    try {
-      const res = await fetch("https://api.github.com/repos/SuppleRhino/" + name + "/releases/latest", {
-        headers: { Accept: "application/vnd.github+json" }
-      });
-      if (!res.ok) return;
-      const release = await res.json();
-      if (release.tag_name) {
-        document.querySelectorAll('[data-repo-version="' + name + '"]').forEach(function(el){
-          el.textContent = release.tag_name;
-        });
-      }
-      const assets = Array.isArray(release.assets) ? release.assets : [];
-      document.querySelectorAll('[data-latest-asset="' + name + '"]').forEach(function(link){
-        const exact = link.dataset.assetName || "";
-        const prefix = link.dataset.assetPrefix || "";
-        const suffix = link.dataset.assetSuffix || "";
-        let asset = exact ? assets.find(function(item){ return item.name === exact; }) : null;
-        if (!asset && prefix) {
-          asset = assets.find(function(item){
-            return item.name.indexOf(prefix) === 0 && item.name.slice(-suffix.length) === suffix;
-          });
-        }
-        if (asset && asset.browser_download_url) link.href = asset.browser_download_url;
-      });
-    } catch (err) {
-      /* Static links remain in place. */
-    }
-  });
-})();
-</script>
 </body>
 </html>

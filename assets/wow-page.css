@@ -1,0 +1,440 @@
+/* ==========================================================================
+   DC's WoW Forever Companion — drill-down page
+   Calm dark-slate product page in the app's own voice: Marcellus / Cinzel
+   lettering, restrained gold accents and simple panels.
+   ========================================================================== */
+
+@font-face {
+  font-family: "LifeCraft";
+  src: url("brand/fonts/LifeCraft.ttf") format("truetype");
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+
+:root {
+  --bg: #10151b;
+  --panel: #161d26;
+  --panel-deep: #0c1117;
+  --gold: #c8a24a;
+  --gold-hi: #f0cc62;
+  --text: #e3e6ea;
+  --muted: #9ba4b0;
+  --hair: rgba(200, 162, 74, .24);
+  --max: 1100px;
+  --pad: 30px;
+}
+
+*, *::before, *::after { box-sizing: border-box; }
+html { scroll-behavior: smooth; }
+body {
+  margin: 0;
+  background: var(--bg);
+  color: var(--text);
+  font-family: "Marcellus", Georgia, serif;
+  font-size: 16.5px;
+  line-height: 1.62;
+  -webkit-font-smoothing: antialiased;
+}
+a { color: var(--gold-hi); }
+img { max-width: 100%; }
+h1, h2, h3, p { margin: 0; }
+ul, ol { margin: 0; padding: 0; }
+
+.wrap { max-width: var(--max); margin: 0 auto; padding: 0 var(--pad); }
+.skip-link { position: absolute; left: -9999px; }
+.skip-link:focus { left: 12px; top: 12px; background: var(--gold-hi); color: #111; padding: 8px 12px; z-index: 200; }
+
+/* Header */
+.site-head {
+  position: sticky;
+  top: 0;
+  z-index: 50;
+  background: rgba(16, 21, 27, .96);
+  border-bottom: 1px solid var(--hair);
+}
+.head-inner {
+  max-width: var(--max);
+  margin: 0 auto;
+  padding: 0 var(--pad);
+  min-height: 64px;
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 8px 26px;
+}
+.brand {
+  font-family: "LifeCraft", "Marcellus", Georgia, serif;
+  font-size: 20px;
+  color: var(--gold-hi);
+  text-decoration: none;
+  margin-right: auto;
+  letter-spacing: .015em;
+}
+.brand:hover { color: #fff; }
+.site-nav { display: flex; flex-wrap: wrap; align-items: center; gap: 4px 22px; }
+.site-nav a {
+  font-family: "Cinzel", "Marcellus", Georgia, serif;
+  font-size: 11px;
+  letter-spacing: .09em;
+  color: #b6bec9;
+  text-decoration: none;
+  padding: 6px 0;
+}
+.site-nav a:hover { color: var(--gold-hi); }
+.site-nav a.nav-back { color: var(--muted); }
+
+/* Hero */
+.hero {
+  padding: 64px 0 52px;
+  display: grid;
+  grid-template-columns: minmax(0, 1.2fr) minmax(220px, .8fr);
+  gap: 36px;
+  align-items: center;
+  border-bottom: 1px solid var(--hair);
+}
+.eyebrow {
+  font-family: "Cinzel", "Marcellus", Georgia, serif;
+  font-size: 11px;
+  letter-spacing: .13em;
+  text-transform: uppercase;
+  color: var(--gold);
+  margin-bottom: 14px;
+}
+.hero h1 {
+  font-family: "LifeCraft", "Marcellus", Georgia, serif;
+  font-weight: 400;
+  font-size: clamp(38px, 5.2vw, 60px);
+  line-height: 1.06;
+  letter-spacing: .01em;
+  color: var(--gold-hi);
+  text-shadow: 0 1px 0 #2a1c05;
+}
+.hero-lede {
+  margin-top: 16px;
+  max-width: 56ch;
+  font-size: 17.5px;
+  line-height: 1.6;
+  color: #cfd4db;
+}
+.hero-actions {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 12px 22px;
+  margin-top: 24px;
+}
+.hero-art { display: flex; justify-content: flex-end; }
+.hero-art img {
+  width: 196px;
+  height: 196px;
+  object-fit: contain;
+  filter: drop-shadow(0 12px 22px rgba(0, 0, 0, .5));
+}
+
+/* Buttons and plain links */
+.btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 44px;
+  padding: 0 20px;
+  background: var(--gold-hi);
+  color: #15120a;
+  border: 1px solid var(--gold-hi);
+  border-radius: 2px;
+  font-family: "Cinzel", "Marcellus", Georgia, serif;
+  font-size: 11.5px;
+  font-weight: 700;
+  letter-spacing: .07em;
+  text-decoration: none;
+}
+.btn:hover { background: #ffe08a; border-color: #ffe08a; }
+.btn:focus-visible, a:focus-visible, summary:focus-visible { outline: 2px solid #8bd3ff; outline-offset: 3px; }
+.text-link {
+  font-family: "Cinzel", "Marcellus", Georgia, serif;
+  font-size: 11px;
+  letter-spacing: .07em;
+  color: #c7ced8;
+  text-decoration: underline;
+  text-decoration-color: rgba(200, 162, 74, .5);
+  text-underline-offset: 4px;
+}
+.text-link:hover { color: var(--gold-hi); text-decoration-color: var(--gold-hi); }
+
+/* Sections */
+.section { padding: 52px 0 0; scroll-margin-top: 84px; }
+.sec-head { margin-bottom: 22px; }
+.sec-head h2 {
+  font-family: "LifeCraft", "Marcellus", Georgia, serif;
+  font-weight: 400;
+  font-size: clamp(26px, 3.2vw, 34px);
+  line-height: 1.15;
+  color: var(--gold-hi);
+}
+.sec-head p { margin-top: 6px; font-size: 15px; color: var(--muted); max-width: 62ch; }
+
+/* Download cards */
+.download-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 18px;
+}
+.download-card {
+  display: flex;
+  flex-direction: column;
+  gap: 9px;
+  padding: 24px 24px 22px;
+  background: var(--panel);
+  border: 1px solid var(--hair);
+  border-radius: 2px;
+}
+.card-top { display: flex; align-items: baseline; flex-wrap: wrap; gap: 8px 12px; }
+.card-top h3 {
+  font-family: "Marcellus", Georgia, serif;
+  font-weight: 400;
+  font-size: 23px;
+  line-height: 1.2;
+  color: #f0e1b6;
+}
+.badge {
+  font-family: "Cinzel", "Marcellus", Georgia, serif;
+  font-size: 10px;
+  letter-spacing: .05em;
+  color: var(--gold);
+  border: 1px solid var(--hair);
+  border-radius: 2px;
+  padding: 2px 7px;
+  white-space: nowrap;
+}
+.card-sub {
+  font-family: "Alegreya Sans", sans-serif;
+  font-size: 11px;
+  letter-spacing: .12em;
+  text-transform: uppercase;
+  color: var(--muted);
+}
+.card-text { font-size: 15px; line-height: 1.58; color: #c5ccd5; }
+.facts { list-style: none; display: grid; gap: 5px; margin: 4px 0 6px; }
+.facts li {
+  position: relative;
+  padding-left: 15px;
+  font-family: "Alegreya Sans", sans-serif;
+  font-size: 13.5px;
+  line-height: 1.5;
+  color: #aeb7c2;
+}
+.facts li::before {
+  content: "";
+  position: absolute;
+  left: 1px;
+  top: .62em;
+  width: 5px;
+  height: 5px;
+  background: var(--gold);
+  rotate: 45deg;
+}
+.facts code, .setup-col code, .trouble code, .android-note code, .guide-card code {
+  font-family: Consolas, "Courier New", monospace;
+  font-size: .92em;
+  color: #e9d48c;
+  overflow-wrap: anywhere;
+}
+.card-actions {
+  margin-top: auto;
+  padding-top: 14px;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 10px 18px;
+}
+.card-actions .btn { min-height: 42px; padding: 0 16px; font-size: 10.5px; }
+
+/* Which download guide */
+.guide-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 22px;
+}
+.guide-card {
+  border-top: 1px solid var(--hair);
+  padding-top: 14px;
+}
+.guide-card h3 {
+  font-family: "Marcellus", Georgia, serif;
+  font-weight: 400;
+  font-size: 19px;
+  color: #f0e1b6;
+  margin-bottom: 6px;
+}
+.guide-card p { font-size: 14.5px; line-height: 1.58; color: #c5ccd5; }
+
+/* Setup */
+.setup-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 26px;
+}
+.setup-col h3 {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  font-family: "Marcellus", Georgia, serif;
+  font-weight: 400;
+  font-size: 19px;
+  color: #f0e1b6;
+  margin-bottom: 10px;
+}
+.step-num {
+  display: inline-grid;
+  place-items: center;
+  width: 25px;
+  height: 25px;
+  flex: none;
+  border: 1px solid var(--hair);
+  border-radius: 50%;
+  font-family: "Cinzel", "Marcellus", Georgia, serif;
+  font-size: 11px;
+  color: var(--gold-hi);
+}
+.setup-col p, .setup-col ol {
+  font-size: 14.5px;
+  line-height: 1.6;
+  color: #c5ccd5;
+  margin-bottom: 10px;
+}
+.setup-col ol { padding-left: 19px; }
+.setup-col li { margin-bottom: 4px; }
+pre {
+  margin: 0 0 12px;
+  padding: 11px 13px;
+  background: var(--panel-deep);
+  border: 1px solid rgba(200, 162, 74, .16);
+  border-left: 2px solid var(--gold);
+  white-space: pre-wrap;
+  overflow-wrap: anywhere;
+  overflow-x: auto;
+}
+pre code { font-family: Consolas, "Courier New", monospace; font-size: 12.5px; line-height: 1.55; color: #e9d48c; }
+.android-note {
+  margin-top: 26px;
+  padding: 16px 18px;
+  background: var(--panel);
+  border-left: 2px solid var(--gold);
+}
+.android-note h3 {
+  font-family: "Marcellus", Georgia, serif;
+  font-weight: 400;
+  font-size: 18px;
+  color: #f0e1b6;
+  margin-bottom: 4px;
+}
+.android-note p { font-size: 14.5px; line-height: 1.58; color: #c5ccd5; }
+
+/* Troubleshooting */
+.trouble-list { border-top: 1px solid var(--hair); }
+.trouble { border-bottom: 1px solid var(--hair); }
+.trouble summary {
+  cursor: pointer;
+  list-style: none;
+  padding: 15px 0;
+  font-family: "Marcellus", Georgia, serif;
+  font-size: 18px;
+  color: #e6d6ad;
+  display: flex;
+  align-items: baseline;
+  gap: 10px;
+}
+.trouble summary::-webkit-details-marker { display: none; }
+.trouble summary::before {
+  content: "+";
+  font-family: "Alegreya Sans", sans-serif;
+  font-size: 17px;
+  color: var(--gold);
+  width: 14px;
+  flex: none;
+}
+.trouble[open] summary::before { content: "−"; }
+.trouble summary:hover { color: var(--gold-hi); }
+.trouble-body { padding: 0 0 18px 24px; max-width: 78ch; }
+.trouble-body p, .trouble-body li { font-size: 14.5px; line-height: 1.6; color: #c5ccd5; margin-bottom: 9px; }
+.trouble-body ul { padding-left: 18px; }
+.trouble-body li { margin-bottom: 4px; }
+
+/* Repositories */
+.repo-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 22px;
+}
+.repo-card {
+  display: block;
+  border-top: 1px solid var(--hair);
+  padding-top: 14px;
+  text-decoration: none;
+}
+.repo-card:hover h3 { color: var(--gold-hi); }
+.repo-card h3 {
+  font-family: "Marcellus", Georgia, serif;
+  font-weight: 400;
+  font-size: 19px;
+  color: #f0e1b6;
+  margin-bottom: 5px;
+}
+.repo-card p { font-size: 14.5px; line-height: 1.55; color: #c5ccd5; margin-bottom: 8px; }
+.repo-link {
+  font-family: "Cinzel", "Marcellus", Georgia, serif;
+  font-size: 10.5px;
+  letter-spacing: .06em;
+  color: var(--gold);
+  text-decoration: underline;
+  text-underline-offset: 4px;
+}
+
+/* Footer */
+.site-foot {
+  margin-top: 62px;
+  border-top: 1px solid var(--hair);
+}
+.foot-inner {
+  max-width: var(--max);
+  margin: 0 auto;
+  padding: 24px var(--pad) 38px;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  gap: 10px 24px;
+  font-family: "Alegreya Sans", sans-serif;
+  font-size: 12.5px;
+  line-height: 1.6;
+  color: #8f98a4;
+}
+.foot-inner p { max-width: 72ch; }
+.foot-links { display: flex; gap: 16px; align-items: flex-start; }
+.foot-links a { color: #c7ced8; text-decoration: underline; text-decoration-color: rgba(200, 162, 74, .5); text-underline-offset: 3px; }
+.foot-links a:hover { color: var(--gold-hi); }
+
+/* Responsive */
+@media (max-width: 900px) {
+  .hero { grid-template-columns: 1fr; gap: 22px; padding: 44px 0 38px; }
+  .hero-art { justify-content: flex-start; order: -1; }
+  .hero-art img { width: 140px; height: 140px; }
+  .download-grid, .setup-grid, .guide-grid, .repo-grid { grid-template-columns: 1fr; }
+  .section { padding-top: 40px; }
+}
+@media (max-width: 620px) {
+  :root { --pad: 18px; }
+  .head-inner { padding-top: 10px; padding-bottom: 10px; gap: 4px 16px; }
+  .brand { font-size: 18px; width: 100%; }
+  .site-nav { gap: 2px 16px; }
+  .site-nav a { font-size: 10px; }
+  .hero-lede { font-size: 16px; }
+  .download-card { padding: 20px 18px; }
+  .card-actions .btn { width: 100%; }
+  .trouble-body { padding-left: 0; }
+  .foot-inner { flex-direction: column; }
+}
+@media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto; }
+  *, *::before, *::after { transition: none !important; }
+}

@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>UpperCask — local-only Android whiskey journal</title>
+<title>UpperCask | local-only Android whiskey journal</title>
 <meta name="description" content="UpperCask is a local-only Android whiskey journal and tasting notebook: log pours, keep label photos, match whiskey colour, record tasting notes and ratings, and export private backups.">
 <link rel="icon" type="image/png" href="assets/brand/uppercask-icon.png">
 <link rel="stylesheet" href="assets/uppercask.css">
@@ -64,7 +64,7 @@
     <section id="features" class="section" aria-labelledby="features-title">
       <div class="sec-head">
         <h2 id="features-title">What it does</h2>
-        <p>Everything you need for a useful tasting notebook, and nothing that phones home.</p>
+        <p>What you can record, look up and back up in the app.</p>
       </div>
       <div class="rule" aria-hidden="true"></div>
       <div class="feature-grid">
@@ -94,7 +94,7 @@
         </article>
         <article class="feature">
           <h3>Private backups</h3>
-          <p>Export the whole library — logs and label photos — to one JSON file. Import checks the file first and shows what will be restored before replacing anything.</p>
+          <p>Export the whole library (logs and label photos) to one JSON file. Import checks the file first and shows what will be restored before replacing anything.</p>
         </article>
         <article class="feature">
           <h3>Day or night</h3>
@@ -135,7 +135,7 @@
           <figcaption><b>Settings</b>Profile, theme and backups</figcaption>
         </figure>
       </div>
-      <p class="gallery-note">Screenshots show the Android app; the gallery is illustrative and the app itself is the source of truth.</p>
+      <p class="gallery-note">Screenshots are from the Android app. Things may look slightly different on your phone.</p>
     </section>
 
     <section id="how" class="section" aria-labelledby="how-title">
@@ -158,11 +158,11 @@
             <h3>Fill in as much as you like</h3>
             <p>The form has five sections:</p>
             <ul>
-              <li><b>The label</b> — photo, brand, name, type, age.</li>
-              <li><b>Origin</b> — country and region.</li>
-              <li><b>Cask &amp; price</b> — cask types, ABV, price and bottle/bar mode.</li>
-              <li><b>In the glass</b> — colour, legs, nose tags, flavour tags, rating.</li>
-              <li><b>Verdict</b> — notes and a favourite toggle.</li>
+              <li><b>The label:</b> photo, brand, name, type, age.</li>
+              <li><b>Origin:</b> country and region.</li>
+              <li><b>Cask and price:</b> cask types, ABV, price and bottle or bar mode.</li>
+              <li><b>In the glass:</b> colour, legs, nose tags, flavour tags, rating.</li>
+              <li><b>Verdict:</b> notes and a favourite toggle.</li>
             </ul>
           </div>
         </article>
@@ -199,7 +199,7 @@
       <div class="required">
         <div>
           <h3>Only four fields are required</h3>
-          <p>Blank colour, legs, ABV, age, price, cask, origin, tags, notes and photo are stored as unset and shown as <b>Not recorded</b> or <b>NAS</b>, rather than guessed.</p>
+          <p>Blank colour, legs, ABV, age, price, cask, origin, tags, notes and photo are stored as unset and shown as <b>Not recorded</b> or <b>NAS</b>. The app doesn't fill them in for you.</p>
         </div>
         <ul class="required-list" aria-label="Required fields">
           <li>Brand name</li>
@@ -213,7 +213,7 @@
     <section id="backups" class="section" aria-labelledby="backups-title">
       <div class="sec-head">
         <h2 id="backups-title">Privacy and backups</h2>
-        <p>Your notebook belongs on your phone, not on a server.</p>
+        <p>How your notes are stored and moved between phones.</p>
       </div>
       <div class="rule" aria-hidden="true"></div>
       <div class="two-col">
@@ -222,7 +222,7 @@
           <ul>
             <li>Logs live in private app storage as <code>uppercask-data.json</code>, with label photos in a private <code>label-photos</code> folder.</li>
             <li>The app declares no <code>INTERNET</code> permission and disables Android cloud backup.</li>
-            <li>No account, no ads, no analytics and no sync service.</li>
+            <li>There is no account system, no ads and no analytics.</li>
             <li>Label photos are picked through the Android photo picker and stored only on the device.</li>
           </ul>
         </div>
@@ -230,7 +230,7 @@
           <h3>Export and import</h3>
           <ul>
             <li><b>Export backup</b> uses Android’s file picker and suggests <code>uppercask-backup-YYYY-MM-DD.json</code>.</li>
-            <li>The file is a versioned JSON envelope holding every log and its label photos.</li>
+            <li>The file is a JSON backup containing every log and its label photos.</li>
             <li><b>Import backup</b> checks the envelope, photos, IDs, ranges and cross-references first, then shows counts and export date before replacing the library.</li>
             <li>A failed import leaves the existing library untouched. Pre-release format v1 files are rejected with an explanation; format v2 is the current shareable format.</li>
           </ul>
@@ -240,17 +240,17 @@
 
     <section class="section" aria-labelledby="a11y-title">
       <div class="sec-head">
-        <h2 id="a11y-title">Accessibility and UX</h2>
-        <p>Readable and operable, not just themed.</p>
+        <h2 id="a11y-title">Accessibility</h2>
+        <p>Touch targets, screen readers and contrast.</p>
       </div>
       <div class="rule" aria-hidden="true"></div>
       <ul class="a11y-list">
-        <li>Primary controls meet the 48dp touch-target guideline, with dense optional tag chips kept comfortably spaced.</li>
-        <li>Text fields expose their label as an accessible name and announce error text as the field error; search has a hidden accessible label.</li>
+        <li>Primary controls meet the 48dp touch-target guideline. Optional tag chips are smaller, with 8dp gaps.</li>
+        <li>Text fields expose their label as an accessible name and announce error text as the field error. Search has a hidden accessible label.</li>
         <li>Bottom navigation uses selectable tabs with icon descriptions suppressed so labels are not read twice.</li>
         <li>Focused fields change both border colour and border weight.</li>
-        <li>No colour-only status: favourites, errors, selection and chart values all carry text or shape cues.</li>
-        <li>Both themes are tested for WCAG AA text contrast (4.5:1) across every foreground/background pair used in the UI.</li>
+        <li>Favourites, errors, selection and chart values carry text or shape cues as well as colour.</li>
+        <li>A unit test checks WCAG AA contrast (4.5:1) for the text and background pairs used in both themes.</li>
       </ul>
     </section>
   </div>
@@ -283,7 +283,7 @@
   <div class="uc-foot-inner">
     <p>
       UpperCask is a personal whiskey journal by SuppleRhino. Whiskey names and labels belong to
-      their respective owners. Your logs, label photos and backups belong to you.
+      their respective owners. Logs, label photos and backups stay on your device unless you export them.
     </p>
     <div class="uc-foot-links">
       <a href="index.html">← All apps</a>

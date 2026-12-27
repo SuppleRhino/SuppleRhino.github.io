@@ -176,7 +176,7 @@ h1, h2, h3, p { margin: 0; }
 /* --------------------------------------------------------------------------
    Projects
    -------------------------------------------------------------------------- */
-.projects { padding: 48px 0 84px; }
+.projects { padding: 48px 0 58px; }
 .projects-head {
   display: flex;
   align-items: baseline;
@@ -387,6 +387,20 @@ h1, h2, h3, p { margin: 0; }
 }
 
 /* --------------------------------------------------------------------------
+   About note
+   -------------------------------------------------------------------------- */
+.about {
+  display: grid;
+  grid-template-columns: 180px minmax(0, 1fr);
+  gap: 10px 40px;
+  padding: 34px 0 64px;
+  border-top: 1px solid var(--ink);
+}
+.about h2 { font-size: 19px; font-weight: 500; letter-spacing: -.005em; }
+.about p { max-width: 68ch; font-size: 17px; line-height: 1.58; color: var(--ink-soft); }
+.about p + p { margin-top: 10px; }
+
+/* --------------------------------------------------------------------------
    Footer
    -------------------------------------------------------------------------- */
 .site-foot { border-top: 1px solid var(--ink); }
@@ -412,6 +426,7 @@ h1, h2, h3, p { margin: 0; }
    -------------------------------------------------------------------------- */
 @media (max-width: 900px) {
   .intro { grid-template-columns: 1fr; gap: 26px; padding: 52px 0 42px; align-items: start; }
+  .about { grid-template-columns: 1fr; gap: 8px; padding-bottom: 46px; }
   .tiles { grid-template-columns: 1fr; }
   .tile { min-height: 0; }
   .tile-wow .tile-art { padding-top: 18px; }

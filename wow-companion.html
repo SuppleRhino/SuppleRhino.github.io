@@ -78,7 +78,7 @@
         <article class="download-card">
           <div class="card-top">
             <h3>HostSuppleCompanion</h3>
-            <span class="badge" data-repo-version="HostSuppleCompanion">v0.2.2</span>
+            <span class="badge" data-repo-version="HostSuppleCompanion">v0.2.3</span>
           </div>
           <p class="card-sub">Windows host · always-on PC</p>
           <p class="card-text">The service that keeps the shared character file on your local network. Run it on one Windows PC that stays on.</p>
@@ -90,7 +90,7 @@
           <div class="card-actions">
             <a class="btn" data-latest-asset="HostSuppleCompanion"
                data-asset-prefix="HostSuppleCompanion-Setup-" data-asset-suffix=".exe"
-               href="https://github.com/SuppleRhino/HostSuppleCompanion/releases/v0.2.2/download/HostSuppleCompanion-Setup-0.2.2.exe">
+               href="https://github.com/SuppleRhino/HostSuppleCompanion/releases/v0.2.3/download/HostSuppleCompanion-Setup-0.2.3.exe">
               Download host installer
             </a>
             <a class="text-link" href="https://github.com/SuppleRhino/HostSuppleCompanion/releases/latest">Release notes</a>
@@ -189,7 +189,7 @@
           <h3><span class="step-num">3</span> Bring over old characters</h3>
           <p>To seed the host from an existing Supple Companion install, choose <code>app-data\companion-data.json</code> in <b>Upload App-Data</b> and upload it.</p>
           <p>If the old install is older than version <code>0.3.0</code>, open the old folder once with Supple Companion <code>0.4.4</code> so the old browser storage is moved into <code>companion-data.json</code> first.</p>
-          <p>The host keeps its data at <code>C:\ProgramData\SuppleCompanionHost\companion-data.json</code>. Uninstalling the host keeps this file.</p>
+          <p>The host keeps its data at <code>C:\ProgramData\SuppleCompanionHost\companion-data.json</code>. It also keeps the last 10 previous copies in the <code>backups</code> folder next to it, and rotates <code>host.log</code> when it reaches 1 MiB. Uninstalling the host keeps the data and backups.</p>
         </div>
       </div>
 

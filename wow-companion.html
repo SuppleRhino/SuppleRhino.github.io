@@ -104,14 +104,14 @@
         <article class="download-card">
           <div class="card-top">
             <h3>Remote Supple Companion</h3>
-            <span class="badge" data-repo-version="RemoteSuppleCompanion">v0.4.12</span>
+            <span class="badge" data-repo-version="RemoteSuppleCompanion">v0.4.13</span>
           </div>
           <p class="card-sub">Windows client · shared data</p>
           <p class="card-text">The Windows app that connects to HostSuppleCompanion. It keeps a local cache so edits still save when the host is offline.</p>
           <ul class="facts">
             <li>Host Connection panel</li>
             <li>Upload App-Data from an existing app-data folder</li>
-            <li>Save to Host for one-tap push, base-aware merges</li>
+            <li>Pull All from Game on Home, Save to Host on Settings</li>
           </ul>
           <div class="card-actions">
             <a class="btn" data-latest-asset="RemoteSuppleCompanion" data-asset-name="Remote.Supple.Companion.exe"
@@ -125,7 +125,7 @@
         <article class="download-card">
           <div class="card-top">
             <h3>Remote Supple Companion</h3>
-            <span class="badge" data-repo-version="RemoteSuppleCompanion">v0.4.12</span>
+            <span class="badge" data-repo-version="RemoteSuppleCompanion">v0.4.13</span>
           </div>
           <p class="card-sub">Android · shared data</p>
           <p class="card-text">The Android client for the same host. Android 17 asks for nearby devices permission on first launch so it can reach your local network.</p>
@@ -186,7 +186,7 @@
             <li>Enter the Token.</li>
             <li>Press <b>Test Connection</b>, then <b>Save and Sync</b>.</li>
           </ol>
-          <p>Changes save to a local cache first and sync when the host is reachable. Press <b>Sync Now</b> to pull and push, or <b>Save to Host</b> to always push this device's local changes onto the host.</p>
+          <p>Changes save to a local cache first and sync when the host is reachable. Press <b>Sync Now</b> to pull and push, or <b>Save to Host</b> to always push this device's local changes onto the host. On the Home screen, <b>Pull All from Game</b> reads every tracked character's add-on snapshot in one pass (level, gold, professions, talents and crafting materials) and saves the updates together.</p>
         </div>
 
         <div class="setup-col">
@@ -280,6 +280,7 @@ Get-Content C:\ProgramData\SuppleCompanionHost\host.log -Tail 30</code></pre>
           <summary>Changes made in Remote Supple Companion do not show on the host</summary>
           <div class="trouble-body">
             <p>Open <b>Settings</b> and press <b>Save to Host</b> in the Host Connection section. v0.4.12 and newer push the local document to the host even if the pending flag was lost, and a change made on only one device always wins even when that device's clock is behind. Press <b>Sync Now</b> on the other device afterwards to pull it.</p>
+            <p>Gold comes from the add-on's copper value. v0.4.13 and newer also accept numeric strings and currency objects, keep existing gold when a snapshot has no gold value, and pull every character at once from <b>Pull All from Game</b> on Home.</p>
             <p>If the status pill shows Conflict, both devices changed the same character since the last sync and the newer change was kept. Make the edit again and press <b>Save to Host</b>. On the host, look for a new <code>saved revision</code> line in <code>host.log</code>.</p>
           </div>
         </details>

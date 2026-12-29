@@ -58,7 +58,7 @@
         <article class="download-card">
           <div class="card-top">
             <h3>Supple Companion</h3>
-            <span class="badge" data-repo-version="SuppleCompanion">v0.4.9</span>
+            <span class="badge" data-repo-version="SuppleCompanion">v0.4.10</span>
           </div>
           <p class="card-sub">Windows desktop · local data</p>
           <p class="card-text">The portable Windows app. Characters live in an app-data folder next to the executable. No host or network setup is needed.</p>
@@ -102,7 +102,7 @@
         <article class="download-card">
           <div class="card-top">
             <h3>Remote Supple Companion</h3>
-            <span class="badge" data-repo-version="RemoteSuppleCompanion">v0.4.9</span>
+            <span class="badge" data-repo-version="RemoteSuppleCompanion">v0.4.10</span>
           </div>
           <p class="card-sub">Windows client · shared data</p>
           <p class="card-text">The Windows app that connects to HostSuppleCompanion. It keeps a local cache so edits still save when the host is offline.</p>
@@ -123,7 +123,7 @@
         <article class="download-card">
           <div class="card-top">
             <h3>Remote Supple Companion</h3>
-            <span class="badge" data-repo-version="RemoteSuppleCompanion">v0.4.9</span>
+            <span class="badge" data-repo-version="RemoteSuppleCompanion">v0.4.10</span>
           </div>
           <p class="card-sub">Android · shared data</p>
           <p class="card-text">The Android client for the same host. Android 17 asks for nearby devices permission on first launch so it can reach your local network.</p>
@@ -190,7 +190,7 @@
         <div class="setup-col">
           <h3><span class="step-num">3</span> Bring over old characters</h3>
           <p>To seed the host from an existing Supple Companion install, choose <code>app-data\companion-data.json</code> in <b>Upload App-Data</b> and upload it.</p>
-          <p>If the old install is older than version <code>0.3.0</code>, open the old folder once with Supple Companion <code>0.4.9</code> so the old browser storage is moved into <code>companion-data.json</code> first.</p>
+          <p>If the old install is older than version <code>0.3.0</code>, open the old folder once with Supple Companion <code>0.4.10</code> so the old browser storage is moved into <code>companion-data.json</code> first.</p>
           <p>The host keeps its data at <code>C:\ProgramData\SuppleCompanionHost\companion-data.json</code>. It also keeps the last 10 previous copies in the <code>backups</code> folder next to it, and rotates <code>host.log</code> when it reaches 1 MiB. Uninstalling the host keeps the data and backups.</p>
         </div>
       </div>
@@ -204,7 +204,7 @@
       <div class="android-note">
         <h3>Pull gold and inventory from WoW Forever</h3>
         <p>In the Windows character plan press <b>Game Setup</b>, choose your WoW Forever folder and press <b>Install Addon</b>, or download the <a href="https://github.com/SuppleRhino/SuppleCompanion/releases/latest/download/SuppleCompanionBridge.zip">SuppleCompanionBridge addon</a> and copy the <code>SuppleCompanionBridge</code> folder into <code>Interface\AddOns\</code>. Restart WoW Forever and enable <b>Supple Companion Bridge</b> at character select.</p>
-        <p>The addon saves gold, bag and bank items, equipped items and profession skill lines. It has no buttons or network calls. WoW writes addon data on <code>/reload</code> or logout. On the Windows character plan press <b>Pull from Game</b> after saving; the app shows the save time and tells you to run <code>/reload</code> or log out when the values are not current.</p>
+        <p>The addon saves gold, bag and bank items, equipped items, profession skill lines and talents. It has no buttons or network calls. WoW writes addon data on <code>/reload</code> or logout. On the Windows character plan press <b>Pull from Game</b> after saving; the app shows the save time and tells you to run <code>/reload</code> or log out when the values are not current.</p>
       </div>
     </section>
 
@@ -276,7 +276,15 @@ Get-Content C:\ProgramData\SuppleCompanionHost\host.log -Tail 30</code></pre>
         <details class="trouble">
           <summary>Uploading existing app-data fails</summary>
           <div class="trouble-body">
-            <p>Choose <code>app-data\companion-data.json</code>, not the whole folder. If the file is missing, open the old Supple Companion folder once with version 0.4.9 or newer so it creates the JSON file from older browser storage. Check that the host URL and token are entered and the host is running.</p>
+            <p>Choose <code>app-data\companion-data.json</code>, not the whole folder. If the file is missing, open the old Supple Companion folder once with version 0.4.10 or newer so it creates the JSON file from older browser storage. Check that the host URL and token are entered and the host is running.</p>
+          </div>
+        </details>
+
+        <details class="trouble">
+          <summary>Pull from Game cannot find a character</summary>
+          <div class="trouble-body">
+            <p>The addon writes an account-wide file at <code>WTF\Account\&lt;account&gt;\SavedVariables\SuppleCompanionBridge.lua</code>. Restart WoW Forever after installing or updating the addon, enable Supple Companion Bridge at character select, log in, then run <code>/reload</code> or log out so WoW writes the file.</p>
+            <p>Addon v0.1.2 saves first and last names, and Pull from Game also accepts older first-name-only snapshots. In the SuppleCompanion repo run <code>node scripts\diagnose-game-data.mjs --app-data "C:\path\to\app-data"</code> to print the characters the app expects, the installed addon version, WoW character folders and every snapshot found.</p>
           </div>
         </details>
       </div>

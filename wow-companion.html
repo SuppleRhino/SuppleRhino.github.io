@@ -55,27 +55,6 @@
       </div>
 
       <div class="download-grid">
-        <article class="download-card">
-          <div class="card-top">
-            <h3>Supple Companion</h3>
-            <span class="badge" data-repo-version="SuppleCompanion">v0.4.11</span>
-          </div>
-          <p class="card-sub">Windows desktop · local data</p>
-          <p class="card-text">The portable Windows app. Characters live in an app-data folder next to the executable. No host or network setup is needed.</p>
-          <ul class="facts">
-            <li>Windows 10 or 11</li>
-            <li>Races, planner, talents, professions and notes</li>
-            <li>Classic WoW and Modern Light/Dark themes</li>
-            <li>Stores data in <code>app-data\companion-data.json</code></li>
-          </ul>
-          <div class="card-actions">
-            <a class="btn" data-latest-asset="SuppleCompanion" data-asset-name="Supple.Companion.exe"
-               href="https://github.com/SuppleRhino/SuppleCompanion/releases/latest/download/Supple.Companion.exe">
-              Download Supple Companion.exe
-            </a>
-            <a class="text-link" href="https://github.com/SuppleRhino/SuppleCompanion/releases/latest">Release notes</a>
-          </div>
-        </article>
 
         <article class="download-card">
           <div class="card-top">
@@ -103,29 +82,29 @@
 
         <article class="download-card">
           <div class="card-top">
-            <h3>Remote Supple Companion</h3>
-            <span class="badge" data-repo-version="RemoteSuppleCompanion">v0.4.13</span>
+            <h3>Supple Companion Client</h3>
+            <span class="badge" data-repo-version="SuppleCompanionClient">v0.5.0</span>
           </div>
           <p class="card-sub">Windows client · shared data</p>
           <p class="card-text">The Windows app that connects to HostSuppleCompanion. It keeps a local cache so edits still save when the host is offline.</p>
           <ul class="facts">
-            <li>Host Connection panel</li>
+            <li>Host Connection panel (can be hidden in Settings)</li>
             <li>Upload App-Data from an existing app-data folder</li>
-            <li>Pull All from Game on Home, Save to Host on Settings</li>
+            <li>Game Setup and Pull All from Game on Home, Save to Host on Settings</li>
           </ul>
           <div class="card-actions">
-            <a class="btn" data-latest-asset="RemoteSuppleCompanion" data-asset-name="Remote.Supple.Companion.exe"
-               href="https://github.com/SuppleRhino/RemoteSuppleCompanion/releases/latest/download/Remote.Supple.Companion.exe">
-              Download Remote exe
+            <a class="btn" data-latest-asset="SuppleCompanionClient" data-asset-name="Supple.Companion.Client.exe"
+               href="https://github.com/SuppleRhino/SuppleCompanionClient/releases/latest/download/Supple.Companion.Client.exe">
+              Download Client exe
             </a>
-            <a class="text-link" href="https://github.com/SuppleRhino/RemoteSuppleCompanion/releases/latest">Release notes</a>
+            <a class="text-link" href="https://github.com/SuppleRhino/SuppleCompanionClient/releases/latest">Release notes</a>
           </div>
         </article>
 
         <article class="download-card">
           <div class="card-top">
-            <h3>Remote Supple Companion</h3>
-            <span class="badge" data-repo-version="RemoteSuppleCompanion">v0.4.13</span>
+            <h3>Supple Companion Client</h3>
+            <span class="badge" data-repo-version="SuppleCompanionClient">v0.5.0</span>
           </div>
           <p class="card-sub">Android · shared data</p>
           <p class="card-text">The Android client for the same host. Android 17 asks for nearby devices permission on first launch so it can reach your local network.</p>
@@ -135,11 +114,11 @@
             <li>Sideload the signed APK</li>
           </ul>
           <div class="card-actions">
-            <a class="btn" data-latest-asset="RemoteSuppleCompanion" data-asset-name="Remote.Supple.Companion.apk"
-               href="https://github.com/SuppleRhino/RemoteSuppleCompanion/releases/latest/download/Remote.Supple.Companion.apk">
+            <a class="btn" data-latest-asset="SuppleCompanionClient" data-asset-name="Supple.Companion.Client.apk"
+               href="https://github.com/SuppleRhino/SuppleCompanionClient/releases/latest/download/Supple.Companion.Client.apk">
               Download Android APK
             </a>
-            <a class="text-link" href="https://github.com/SuppleRhino/RemoteSuppleCompanion/releases/latest">Release notes</a>
+            <a class="text-link" href="https://github.com/SuppleRhino/SuppleCompanionClient/releases/latest">Release notes</a>
           </div>
         </article>
       </div>
@@ -156,11 +135,11 @@
         </article>
         <article class="guide-card">
           <h3>Share between devices</h3>
-          <p>Install <b>HostSuppleCompanion</b> on a Windows PC that stays on. Install <b>Remote Supple Companion</b> on the other Windows PCs and Android phones.</p>
+          <p>Install <b>HostSuppleCompanion</b> on a Windows PC that stays on. Install <b>Supple Companion Client</b> on the other Windows PCs and Android phones.</p>
         </article>
         <article class="guide-card">
           <h3>Move existing data</h3>
-          <p>In Remote Supple Companion open <b>Host Connection</b>, pick <code>app-data\companion-data.json</code> from the old install and press <b>Upload App-Data</b>.</p>
+          <p>In Supple Companion Client open <b>Host Connection</b>, pick <code>app-data\companion-data.json</code> from the old install and press <b>Upload App-Data</b>.</p>
         </article>
       </div>
     </section>
@@ -180,19 +159,19 @@
 
         <div class="setup-col">
           <h3><span class="step-num">2</span> Connect a client</h3>
-          <p>Open Remote Supple Companion on Windows or Android and find the <b>Host Connection</b> section on the Settings page.</p>
+          <p>Open Supple Companion Client on Windows or Android and find the <b>Host Connection</b> section on the Settings page.</p>
           <ol>
             <li>Enter the host URL from <code>connection.txt</code>.</li>
             <li>Enter the Token.</li>
             <li>Press <b>Test Connection</b>, then <b>Save and Sync</b>.</li>
           </ol>
-          <p>Changes save to a local cache first and sync when the host is reachable. Press <b>Sync Now</b> to pull and push, or <b>Save to Host</b> to always push this device's local changes onto the host. On the Home screen, <b>Pull All from Game</b> reads every tracked character's add-on snapshot in one pass (level, gold, professions, talents and crafting materials) and saves the updates together.</p>
+          <p>Changes save to a local cache first and sync when the host is reachable. Press <b>Sync Now</b> to pull and push, or <b>Save to Host</b> to always push this device's local changes onto the host. On the Home screen, <b>Game Setup</b> installs the add-on and <b>Pull All from Game</b> reads every tracked character's add-on snapshot in one pass (level, gold, professions, talents and crafting materials) and saves the updates together. Settings also has a <b>Hide server and remote functions</b> button if you want a local-only view.</p>
         </div>
 
         <div class="setup-col">
           <h3><span class="step-num">3</span> Bring over old characters</h3>
           <p>To seed the host from an existing Supple Companion install, choose <code>app-data\companion-data.json</code> in <b>Upload App-Data</b> and upload it.</p>
-          <p>If the old install is older than version <code>0.3.0</code>, open the old folder once with Supple Companion <code>0.4.11</code> so the old browser storage is moved into <code>companion-data.json</code> first.</p>
+          <p>If the old install is older than version <code>0.3.0</code>, open the old folder once with archived Supple Companion <code>0.4.13</code> so the old browser storage is moved into <code>companion-data.json</code> first.</p>
           <p>The host keeps its data at <code>C:\ProgramData\SuppleCompanionHost\companion-data.json</code>. It also keeps the last 10 previous copies in the <code>backups</code> folder next to it, and rotates <code>host.log</code> when it reaches 1 MiB. Uninstalling the host keeps the data and backups.</p>
           <p>Host v0.3.0 and newer can also keep local history snapshots and optionally send metrics and logs to Grafana Cloud through OTLP. The host installer asks for the OTLP endpoint, instance ID and access policy token and tests the connection; an importable Grafana Overview dashboard and a setup guide live in the <a href="https://github.com/SuppleRhino/HostSuppleCompanion/tree/main/observability">HostSuppleCompanion observability folder</a>.</p>
         </div>
@@ -206,8 +185,8 @@
 
       <div class="android-note">
         <h3>Pull gold and inventory from WoW Forever</h3>
-        <p>In the Windows character plan press <b>Game Setup</b>, choose your WoW Forever folder and press <b>Install Addon</b>, or download the <a href="https://github.com/SuppleRhino/SuppleCompanion/releases/latest/download/SuppleCompanionBridge.zip">SuppleCompanionBridge addon</a> and copy the <code>SuppleCompanionBridge</code> folder into <code>Interface\AddOns\</code>. Restart WoW Forever and enable <b>Supple Companion Bridge</b> at character select.</p>
-        <p>The addon saves gold, bag and bank items, equipped items, profession skill lines and talents. It has no buttons or network calls. WoW writes addon data on <code>/reload</code> or logout. On the Windows character plan press <b>Pull from Game</b> after saving; the app shows the save time and tells you to run <code>/reload</code> or log out when the values are not current.</p>
+        <p>Press <b>Game Setup</b> on the Home header or a Windows character plan, choose your WoW Forever folder and press <b>Install Addon</b>, or download the <a href="https://github.com/SuppleRhino/SuppleCompanionClient/releases/latest/download/SuppleCompanionBridge.zip">SuppleCompanionBridge addon</a> and copy the <code>SuppleCompanionBridge</code> folder into <code>Interface\AddOns\</code>. Restart WoW Forever and enable <b>Supple Companion Bridge</b> at character select.</p>
+        <p>The addon saves gold, bag and bank items, equipped items, profession skill lines and talents, and makes no network calls. WoW writes addon data on <code>/reload</code> or logout. Addon v0.1.4 adds a small draggable <b>Save &amp; Reload</b> button on screen: click it to refresh the current character's snapshot, save it and reload the UI so WoW writes the file immediately. Then press <b>Pull All from Game</b> on Home (or <b>Pull from Game</b> on a Windows character plan); the app shows the save time.</p>
       </div>
     </section>
 
@@ -277,7 +256,7 @@ Get-Content C:\ProgramData\SuppleCompanionHost\host.log -Tail 30</code></pre>
         </details>
 
         <details class="trouble">
-          <summary>Changes made in Remote Supple Companion do not show on the host</summary>
+          <summary>Changes made in Supple Companion Client do not show on the host</summary>
           <div class="trouble-body">
             <p>Open <b>Settings</b> and press <b>Save to Host</b> in the Host Connection section. v0.4.12 and newer push the local document to the host even if the pending flag was lost, and a change made on only one device always wins even when that device's clock is behind. Press <b>Sync Now</b> on the other device afterwards to pull it.</p>
             <p>Gold comes from the add-on's copper value. v0.4.13 and newer also accept numeric strings and currency objects, keep existing gold when a snapshot has no gold value, and pull every character at once from <b>Pull All from Game</b> on Home.</p>
@@ -288,7 +267,7 @@ Get-Content C:\ProgramData\SuppleCompanionHost\host.log -Tail 30</code></pre>
         <details class="trouble">
           <summary>Uploading existing app-data fails</summary>
           <div class="trouble-body">
-            <p>Choose <code>app-data\companion-data.json</code>, not the whole folder. If the file is missing, open the old Supple Companion folder once with version 0.4.11 or newer so it creates the JSON file from older browser storage. Check that the host URL and token are entered and the host is running.</p>
+            <p>Choose <code>app-data\companion-data.json</code>, not the whole folder. If the file is missing, open the old Supple Companion folder once with version 0.4.13 or newer (archived release) so it creates the JSON file from older browser storage. Check that the host URL and token are entered and the host is running.</p>
           </div>
         </details>
 
@@ -296,8 +275,8 @@ Get-Content C:\ProgramData\SuppleCompanionHost\host.log -Tail 30</code></pre>
           <summary>Pull from Game cannot find a character</summary>
           <div class="trouble-body">
             <p>The addon writes an account-wide file at <code>WTF\Account\&lt;account&gt;\SavedVariables\SuppleCompanionBridge.lua</code>. Restart WoW Forever after installing or updating the addon, enable Supple Companion Bridge at character select, log in, then run <code>/reload</code> or log out so WoW writes the file.</p>
-            <p>Addon v0.1.3 saves first and last names, professions and talents. Professions come from <code>GetProfessions</code> and <code>GetProfessionInfo</code>; class talents come from WoW Forever's <code>C_Traits</code> system. Pull from Game also accepts older first-name-only snapshots. If professions or talents are missing, install the addon again from Game Setup, restart WoW, log in, then run <code>/reload</code> or log out before pulling.</p>
-            <p>In the SuppleCompanion repo run <code>node scripts\diagnose-game-data.mjs --app-data "C:\path\to\app-data"</code> to print the characters the app expects, the installed addon version, WoW character folders, snapshot skills and talents, and every snapshot found.</p>
+            <p>Addon v0.1.4 saves first and last names, professions, talents and gold. Professions come from <code>GetProfessions</code> and <code>GetProfessionInfo</code>; class talents come from WoW Forever's <code>C_Traits</code> system. It debounces its snapshot timer, refreshes shortly after entering the world, and only writes gold when <code>GetMoney()</code> returns a valid value so a snapshot is not saved with a premature 0 gold value. A draggable <b>Save &amp; Reload</b> button refreshes the current character, saves and reloads the UI. Pull from Game also accepts older first-name-only snapshots. If professions, talents or gold are missing, install the addon again from Game Setup, restart WoW, log in, then use the button or run <code>/reload</code> or log out before pulling.</p>
+            <p>In the SuppleCompanionClient repo run <code>node scripts\diagnose-game-data.mjs --app-data "C:\path\to\app-data"</code> to print the characters the app expects, the installed addon version, WoW character folders, snapshot skills and talents, and every snapshot found.</p>
           </div>
         </details>
       </div>
@@ -309,19 +288,14 @@ Get-Content C:\ProgramData\SuppleCompanionHost\host.log -Tail 30</code></pre>
         <p>Source code, issues and release history.</p>
       </div>
       <div class="repo-grid">
-        <a class="repo-card" href="https://github.com/SuppleRhino/SuppleCompanion">
-          <h3>SuppleCompanion</h3>
-          <p>Portable Windows app with local app-data storage.</p>
-          <span class="repo-link">Open repo →</span>
-        </a>
-        <a class="repo-card" href="https://github.com/SuppleRhino/HostSuppleCompanion">
+                <a class="repo-card" href="https://github.com/SuppleRhino/HostSuppleCompanion">
           <h3>HostSuppleCompanion</h3>
           <p>Windows host service, installer and Host_Checker.ps1.</p>
           <span class="repo-link">Open repo →</span>
         </a>
-        <a class="repo-card" href="https://github.com/SuppleRhino/RemoteSuppleCompanion">
-          <h3>RemoteSuppleCompanion</h3>
-          <p>Windows and Android client with host sync and offline cache.</p>
+        <a class="repo-card" href="https://github.com/SuppleRhino/SuppleCompanionClient">
+          <h3>SuppleCompanionClient</h3>
+          <p>Windows and Android client with host sync, offline cache and game add-on support.</p>
           <span class="repo-link">Open repo →</span>
         </a>
       </div>
@@ -341,7 +315,7 @@ Get-Content C:\ProgramData\SuppleCompanionHost\host.log -Tail 30</code></pre>
 
 <script>
 (function(){
-  const repos = ["SuppleCompanion", "HostSuppleCompanion", "RemoteSuppleCompanion"];
+  const repos = ["HostSuppleCompanion", "SuppleCompanionClient"];
   repos.forEach(async function(name){
     try {
       const res = await fetch("https://api.github.com/repos/SuppleRhino/" + name + "/releases/latest", {

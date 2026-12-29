@@ -34,7 +34,8 @@
         <p class="hero-lede">
           A set of Windows and Android tools for World of Warcraft: Forever. Browse every
           race and class, plan characters and talents, track professions, and share one
-          character list across the house.
+          character list across the house. Pick the Classic WoW look or the modern Supper
+          Club theme, with Light and Dark modes.
         </p>
         <div class="hero-actions">
           <a class="btn" href="#downloads">Download the apps</a>
@@ -57,13 +58,14 @@
         <article class="download-card">
           <div class="card-top">
             <h3>Supple Companion</h3>
-            <span class="badge" data-repo-version="SuppleCompanion">v0.4.8</span>
+            <span class="badge" data-repo-version="SuppleCompanion">v0.4.9</span>
           </div>
           <p class="card-sub">Windows desktop · local data</p>
           <p class="card-text">The portable Windows app. Characters live in an app-data folder next to the executable. No host or network setup is needed.</p>
           <ul class="facts">
             <li>Windows 10 or 11</li>
             <li>Races, planner, talents, professions and notes</li>
+            <li>Classic WoW and Modern Light/Dark themes</li>
             <li>Stores data in <code>app-data\companion-data.json</code></li>
           </ul>
           <div class="card-actions">
@@ -100,7 +102,7 @@
         <article class="download-card">
           <div class="card-top">
             <h3>Remote Supple Companion</h3>
-            <span class="badge" data-repo-version="RemoteSuppleCompanion">v0.4.8</span>
+            <span class="badge" data-repo-version="RemoteSuppleCompanion">v0.4.9</span>
           </div>
           <p class="card-sub">Windows client · shared data</p>
           <p class="card-text">The Windows app that connects to HostSuppleCompanion. It keeps a local cache so edits still save when the host is offline.</p>
@@ -121,7 +123,7 @@
         <article class="download-card">
           <div class="card-top">
             <h3>Remote Supple Companion</h3>
-            <span class="badge" data-repo-version="RemoteSuppleCompanion">v0.4.8</span>
+            <span class="badge" data-repo-version="RemoteSuppleCompanion">v0.4.9</span>
           </div>
           <p class="card-sub">Android · shared data</p>
           <p class="card-text">The Android client for the same host. Android 17 asks for nearby devices permission on first launch so it can reach your local network.</p>
@@ -176,7 +178,7 @@
 
         <div class="setup-col">
           <h3><span class="step-num">2</span> Connect a client</h3>
-          <p>Open Remote Supple Companion on Windows or Android and find the <b>Host Connection</b> section on the home page.</p>
+          <p>Open Remote Supple Companion on Windows or Android and find the <b>Host Connection</b> section on the Settings page.</p>
           <ol>
             <li>Enter the host URL from <code>connection.txt</code>.</li>
             <li>Enter the Token.</li>
@@ -188,7 +190,7 @@
         <div class="setup-col">
           <h3><span class="step-num">3</span> Bring over old characters</h3>
           <p>To seed the host from an existing Supple Companion install, choose <code>app-data\companion-data.json</code> in <b>Upload App-Data</b> and upload it.</p>
-          <p>If the old install is older than version <code>0.3.0</code>, open the old folder once with Supple Companion <code>0.4.8</code> so the old browser storage is moved into <code>companion-data.json</code> first.</p>
+          <p>If the old install is older than version <code>0.3.0</code>, open the old folder once with Supple Companion <code>0.4.9</code> so the old browser storage is moved into <code>companion-data.json</code> first.</p>
           <p>The host keeps its data at <code>C:\ProgramData\SuppleCompanionHost\companion-data.json</code>. It also keeps the last 10 previous copies in the <code>backups</code> folder next to it, and rotates <code>host.log</code> when it reaches 1 MiB. Uninstalling the host keeps the data and backups.</p>
         </div>
       </div>
@@ -274,7 +276,7 @@ Get-Content C:\ProgramData\SuppleCompanionHost\host.log -Tail 30</code></pre>
         <details class="trouble">
           <summary>Uploading existing app-data fails</summary>
           <div class="trouble-body">
-            <p>Choose <code>app-data\companion-data.json</code>, not the whole folder. If the file is missing, open the old Supple Companion folder once with version 0.4.8 or newer so it creates the JSON file from older browser storage. Check that the host URL and token are entered and the host is running.</p>
+            <p>Choose <code>app-data\companion-data.json</code>, not the whole folder. If the file is missing, open the old Supple Companion folder once with version 0.4.9 or newer so it creates the JSON file from older browser storage. Check that the host URL and token are entered and the host is running.</p>
           </div>
         </details>
       </div>

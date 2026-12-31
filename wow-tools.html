@@ -222,9 +222,9 @@
             <li>List, quantities and window state survive <code>/reload</code>; type <code>/sc</code> to toggle</li>
           </ul>
           <div class="card-actions">
-            <a class="btn" data-latest-asset="SuppleCrafter" data-asset-name="SuppleCrafter-1.1.2.zip"
-               href="https://github.com/SuppleRhino/SuppleCrafter/releases/download/v1.1.2/SuppleCrafter-1.1.2.zip">
-              Download SuppleCrafter-1.1.2.zip
+            <a class="btn" data-latest-asset="SuppleCrafter" data-asset-prefix="SuppleCrafter-" data-asset-suffix=".zip"
+               href="https://github.com/SuppleRhino/SuppleCrafter/releases/latest/download/SuppleCrafter-1.1.2.zip">
+              Download SuppleCrafter
             </a>
             <a class="text-link" href="https://github.com/SuppleRhino/SuppleCrafter/releases/latest">Release notes</a>
           </div>
@@ -273,7 +273,7 @@
         </article>
         <article class="guide-card">
           <h3>Track a recipe's materials</h3>
-          <p>Download <b>SuppleCrafter-1.1.2.zip</b> and copy the <code>SuppleCrafter</code> folder into <code>Interface\AddOns\</code>. Select any recipe in the Professions window and press <b>Add to Tracker</b>.</p>
+          <p>Download <b>SuppleCrafter</b> and copy the <code>SuppleCrafter</code> folder into <code>Interface\AddOns\</code>. Select any recipe in the Professions window and press <b>Add to Tracker</b>.</p>
         </article>
       </div>
     </section>
@@ -483,7 +483,10 @@ Get-Content C:\ProgramData\SuppleCompanionHost\host.log -Tail 30</code></pre>
             return item.name.indexOf(prefix) === 0 && item.name.slice(-suffix.length) === suffix;
           });
         }
-        if (asset && asset.browser_download_url) link.href = asset.browser_download_url;
+        if (asset && asset.browser_download_url) {
+          link.href = asset.browser_download_url;
+          if (prefix || suffix) link.textContent = "Download " + asset.name;
+        }
       });
     } catch (err) {
       /* Static links remain in place. */

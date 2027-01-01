@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>SuppleRhino's WoW Tools and Add Ons</title>
-<meta name="description" content="Downloads, setup and troubleshooting for SuppleRhino's World of Warcraft: Forever tools: WoW Forever Companion apps, the bridge add-on, SuppleStonks and SuppleCrafter.">
+<meta name="description" content="Downloads, setup and troubleshooting for SuppleRhino's World of Warcraft: Forever tools: WoW Forever Companion apps, the bridge add-on, SuppleForever.">
 <link rel="icon" type="image/png" href="assets/brand/companion-icon.png">
 <link rel="stylesheet" href="assets/fonts.css">
 <link rel="stylesheet" href="assets/wow-page.css">
@@ -18,8 +18,7 @@
     <nav class="site-nav" aria-label="Primary">
       <a class="nav-back" href="index.html">← All apps</a>
       <a href="#downloads">Downloads</a>
-      <a href="#supplestonks">SuppleStonks</a>
-      <a href="#supplecrafter">SuppleCrafter</a>
+      <a href="#suppleforever">SuppleForever</a>
       <a href="#setup">Setup</a>
       <a href="#troubleshooting">Troubleshooting</a>
       <a href="#repos">Repositories</a>
@@ -37,13 +36,12 @@
           Everything I made for World of Warcraft: Forever on one page. The Companion apps
           track characters, talents, professions and shared lists across Windows and Android.
           The add-ons run inside the game: the Companion bridge saves your character snapshot,
-          SuppleStonks ranks your learned crafting recipes by auction profit, and SuppleCrafter
-          tracks a selected recipe's materials and what is still missing.
+          SuppleForever ranks your learned crafting recipes by auction profit and tracks the
+          materials and completion of the recipes you choose to make.
         </p>
         <div class="hero-actions">
           <a class="btn" href="#downloads">Download the apps</a>
-          <a class="text-link" href="#supplestonks">SuppleStonks add-on</a>
-          <a class="text-link" href="#supplecrafter">SuppleCrafter add-on</a>
+          <a class="text-link" href="#suppleforever">SuppleForever add-on</a>
           <a class="text-link" href="#setup">Setup guide</a>
           <a class="text-link" href="#troubleshooting">Fix a connection problem</a>
         </div>
@@ -129,122 +127,60 @@
       </div>
     </section>
 
-    <section id="supplestonks" class="section" aria-labelledby="stonks-h">
+    <section id="suppleforever" class="section" aria-labelledby="forever-h">
       <div class="sec-head">
-        <h2 id="stonks-h">SuppleStonks (in-game add-on)</h2>
+        <h2 id="forever-h">SuppleForever (in-game add-on)</h2>
         <p>
-          Ranks the learned Tailoring, Leatherworking, Blacksmithing, Alchemy and Engineering recipes of your character
-          by auction profit, and works out how many you can afford with your gold after the 5%
-          listing fee paid upfront on each craft.
+          One add-on for making profitable crafts and tracking the materials to finish them.
+          It prices your learned recipes at the auction house, works out the biggest batch your
+          gold covers after the 5% listing fee, and sends that recipe and its craft count straight
+          to the SuppleForever tracker.
         </p>
       </div>
 
       <div class="download-grid">
         <article class="download-card">
           <div class="card-top">
-            <h3>SuppleStonks</h3>
-            <span class="badge" data-repo-version="SuppleStonks">v1.1.3</span>
+            <h3>SuppleForever</h3>
+            <span class="badge" data-repo-version="SuppleForever">v1.0.0</span>
           </div>
-          <p class="card-sub">WoW Forever add-on · Interface 16001</p>
+          <p class="card-sub">WoW Forever add-on ? Interface 16001</p>
           <p class="card-text">
-            Open the Auction House, press <b>Scan Auction House</b>, and pick a recipe to see its
-            reagents, listing fee, profit per craft and a buy list. Press <b>Track plan</b> to open
-            a second movable window that stays open while the main window is closed and tracks
-            what is left to buy as your bags and bank change.
+            Scan auction prices, rank recipes by profit, and press <b>Track plan</b> to add a recipe
+            and its planned craft count to the tracker. You can also press <b>Add to Tracker</b>
+            in the Professions window for any recipe you are looking at.
           </p>
           <ul class="facts">
             <li>Read-only auction queries; never buys, bids, posts or cancels</li>
-            <li>Recipes captured per character; auction prices shared on the account</li>
-            <li>Remembers window size, position and filters</li>
-            <li>Type <code>/ss</code> to open or <code>/ss scan</code> to scan</li>
+            <li>Tracker shows Bag / Bank owned, Need remaining, and a Done badge as you craft</li>
+            <li>Remove, collapse, clear with confirmation, lock, drag and resize</li>
+            <li>Prices account-wide; learned recipes, plans and tracker per character</li>
+            <li>Type <code>/sf</code> to open, <code>/sf scan</code> to scan, <code>/sc</code> to toggle the tracker</li>
           </ul>
           <div class="card-actions">
-            <a class="btn" data-latest-asset="SuppleStonks" data-asset-name="SuppleStonks.zip"
-               href="https://github.com/SuppleRhino/SuppleStonks/releases/download/v1.1.3/SuppleStonks.zip">
-              Download SuppleStonks.zip
+            <a class="btn" data-latest-asset="SuppleForever" data-asset-prefix="SuppleForever-" data-asset-suffix=".zip"
+               href="https://github.com/SuppleRhino/SuppleForever/releases/latest/download/SuppleForever-1.0.0.zip">
+              Download SuppleForever
             </a>
-            <a class="text-link" href="https://github.com/SuppleRhino/SuppleStonks/releases/latest">Release notes</a>
+            <a class="text-link" href="https://github.com/SuppleRhino/SuppleForever/releases/latest">Release notes</a>
           </div>
         </article>
 
         <article class="download-card">
           <div class="card-top">
-            <h3>Install and first scan</h3>
+            <h3>Install and use</h3>
           </div>
-          <p class="card-sub">1 minute, inside the game</p>
+          <p class="card-sub">2 minutes, inside the game</p>
           <p class="card-text">
-            Unzip <code>SuppleStonks.zip</code> into <code>Interface\AddOns\</code> so you get
-            <code>AddOns\SuppleStonks\SuppleStonks.toc</code>, then <code>/reload</code>.
+            Remove the old <code>SuppleStonks</code> and <code>SuppleCrafter</code> folders, then
+            unzip into <code>Interface\AddOns\</code> so you get
+            <code>AddOns\SuppleForever\SuppleForever.toc</code>. Tick SuppleForever at character
+            select and log in. Your saved prices, recipes, plans and tracker carry over.
           </p>
           <ul class="facts">
             <li>Open each profession window once to capture your learned recipes</li>
-            <li>Type <code>/ss</code>, then open the Auction House</li>
-            <li>Press the red <b>Scan Auction House</b> button and wait for the finish line in chat</li>
-            <li>Prices stay saved with their age until the next scan</li>
-          </ul>
-          <p class="card-text">
-            Recipes without auction data for an output or a required reagent are hidden and counted
-            under the list. Auction prices never include a vendor guess: WoW only reports the vendor
-            sell price, not the higher buy price.
-          </p>
-        </article>
-      </div>
-    </section>
-
-    <section id="supplecrafter" class="section" aria-labelledby="crafter-h">
-      <div class="sec-head">
-        <h2 id="crafter-h">SuppleCrafter (in-game add-on)</h2>
-        <p>
-          Adds an <b>Add to Tracker</b> button to the Professions window. The recipe you are
-          looking at lands on a movable tracker that lists its materials, how many you already
-          have in bags and bank, and how many are still missing.
-        </p>
-      </div>
-
-      <div class="download-grid">
-        <article class="download-card">
-          <div class="card-top">
-            <h3>SuppleCrafter</h3>
-            <span class="badge" data-repo-version="SuppleCrafter">v1.1.2</span>
-          </div>
-          <p class="card-sub">WoW Forever add-on · Interface 16001</p>
-          <p class="card-text">
-            Set the craft quantity (1-999) by typing or with the - and + buttons. Each material
-            row shows <b>Bag / Bank</b> owned and, under <b>Need</b>, the number still missing.
-            Rows turn green with a check when you have enough; hover a row for the item tooltip
-            and the batch total.
-          </p>
-          <ul class="facts">
-            <li>Counts bags and the bank per character; the account bank is excluded</li>
-            <li>Measures crafts made against the target and marks Done when reached</li>
-            <li>Quality tiers of one material share a row and count together</li>
-            <li>Remove, collapse, clear with confirmation, lock, drag and resize</li>
-            <li>List, quantities and window state survive <code>/reload</code>; type <code>/sc</code> to toggle</li>
-          </ul>
-          <div class="card-actions">
-            <a class="btn" data-latest-asset="SuppleCrafter" data-asset-prefix="SuppleCrafter-" data-asset-suffix=".zip"
-               href="https://github.com/SuppleRhino/SuppleCrafter/releases/latest/download/SuppleCrafter-1.1.2.zip">
-              Download SuppleCrafter
-            </a>
-            <a class="text-link" href="https://github.com/SuppleRhino/SuppleCrafter/releases/latest">Release notes</a>
-          </div>
-        </article>
-
-        <article class="download-card">
-          <div class="card-top">
-            <h3>Install</h3>
-          </div>
-          <p class="card-sub">1 minute, inside the game</p>
-          <p class="card-text">
-            Unzip into <code>Interface\AddOns\</code> so you get
-            <code>AddOns\SuppleCrafter\SuppleCrafter.toc</code>, tick SuppleCrafter at character
-            select and log in. Open Professions, select a recipe and press
-            <b>Add to Tracker</b>.
-          </p>
-          <ul class="facts">
-            <li>Pressing Add again on the same recipe adds +1 to its quantity</li>
-            <li>Only required materials are tracked; optional and finishing slots are skipped</li>
-            <li>Each character keeps its own list and window layout</li>
+            <li>Open the Auction House and press <b>Scan Auction House</b> (or <code>/sf scan</code>)</li>
+            <li>Pick a recipe, then press <b>Track plan</b> or <b>Send to chat</b></li>
           </ul>
         </article>
       </div>
@@ -268,12 +204,8 @@
           <p>In Supple Companion Client open <b>Host Connection</b>, pick <code>app-data\companion-data.json</code> from the old install and press <b>Upload App-Data</b>.</p>
         </article>
         <article class="guide-card">
-          <h3>Crafting profit in game</h3>
-          <p>Download <b>SuppleStonks.zip</b> and copy the <code>SuppleStonks</code> folder into <code>Interface\AddOns\</code>. It runs inside WoW Forever and needs the Auction House open only while scanning.</p>
-        </article>
-        <article class="guide-card">
-          <h3>Track a recipe's materials</h3>
-          <p>Download <b>SuppleCrafter</b> and copy the <code>SuppleCrafter</code> folder into <code>Interface\AddOns\</code>. Select any recipe in the Professions window and press <b>Add to Tracker</b>.</p>
+          <h3>Craft profit and track materials</h3>
+          <p>Download <b>SuppleForever</b> and copy the <code>SuppleForever</code> folder into <code>Interface\AddOns\</code>. Scan at the Auction House, then press <b>Track plan</b> to watch your materials and craft progress.</p>
         </article>
       </div>
     </section>
@@ -432,15 +364,10 @@ Get-Content C:\ProgramData\SuppleCompanionHost\host.log -Tail 30</code></pre>
           <p>Windows and Android client with host sync, offline cache and game add-on support.</p>
           <span class="repo-link">Open repo →</span>
         </a>
-        <a class="repo-card" href="https://github.com/SuppleRhino/SuppleStonks">
-          <h3>SuppleStonks</h3>
-          <p>WoW Forever add-on for auction profit rankings and affordable craft plans.</p>
-          <span class="repo-link">Open repo →</span>
-        </a>
-        <a class="repo-card" href="https://github.com/SuppleRhino/SuppleCrafter">
-          <h3>SuppleCrafter</h3>
-          <p>WoW Forever add-on that tracks a selected recipe's materials and what is still needed.</p>
-          <span class="repo-link">Open repo →</span>
+        <a class="repo-card" href="https://github.com/SuppleRhino/SuppleForever">
+          <h3>SuppleForever</h3>
+          <p>WoW Forever add-on combining auction profit rankings with a live crafting tracker.</p>
+          <span class="repo-link">Open repo ?</span>
         </a>
       </div>
     </section>
@@ -459,7 +386,7 @@ Get-Content C:\ProgramData\SuppleCompanionHost\host.log -Tail 30</code></pre>
 
 <script>
 (function(){
-  const repos = ["HostSuppleCompanion", "SuppleCompanionClient", "SuppleStonks", "SuppleCrafter"];
+  const repos = ["HostSuppleCompanion", "SuppleCompanionClient", "SuppleForever"];
   repos.forEach(async function(name){
     try {
       const res = await fetch("https://api.github.com/repos/SuppleRhino/" + name + "/releases/latest", {
